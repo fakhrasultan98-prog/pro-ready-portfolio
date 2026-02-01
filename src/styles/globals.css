@@ -1,0 +1,59 @@
+/* Reset & font */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+
+  /* Background image for entire site */
+  background-image: url("/aa.jpg"); /* Make sure hero.jpg is in public folder */
+  background-size: cover;           /* Full screen */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;     /* Fixed background on scroll */
+  min-height: 100vh;
+}
+
+/* Overlay class for pages (makes text readable) */
+.overlay {
+  background-color: rgba(255, 255, 255, 0.85); /* white semi-transparent overlay */
+  padding: 40px;
+  border-radius: 12px;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Links styling */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Main container default padding */
+main {
+  min-height: 80vh;
+  padding: 60px 20px;
+}
+
+/* Headings */
+h1, h2, h3 {
+  font-weight: bold;
+}
+
+/* Buttons */
+button, .btn {
+  padding: 12px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Optional hover effect */
+button:hover, .btn:hover {
+  opacity: 0.9;
+}
